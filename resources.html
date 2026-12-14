@@ -34,7 +34,7 @@
     <header>
       <nav class="navbar navbar-expand-lg pp-navbar" aria-label="Main navigation">
         <div class="container">
-          <a class="navbar-brand" href="index.html">PawPal</a>
+          <a class="navbar-brand pp-wordmark" href="index.html">Paw<span class="pp-wordmark-pal">Pal</span><span class="pp-wordmark-dot" aria-hidden="true"></span></a>
 
           <!-- Emergency link sits outside the collapsing menu so it is always visible, even on phones -->
           <a class="nav-emergency px-3 py-2 text-decoration-none ms-auto ms-lg-0 me-2 me-lg-0 order-lg-last" href="resources.html#emergency">Emergency</a>
@@ -70,14 +70,102 @@
     </header>
 
     <main id="main" class="container py-5">
+
       <h1>Resources</h1>
-      <h2 id="emergency">Emergency contacts</h2>
-      <p class="pp-muted pp-prose">Page content goes here.</p>
+      <p class="pp-muted pp-prose pp-section">Emergency contacts, poison control, and trusted pet-care guides, all in one place.</p>
+
+      <!-- Emergency contacts (the Emergency link in the navbar lands here) -->
+      <section class="pp-section" aria-labelledby="emergency">
+        <h2 id="emergency" class="mb-3">Emergency contacts</h2>
+        <div class="row g-4">
+
+          <div class="col-md-6">
+            <article class="card h-100">
+              <div class="card-body">
+                <p class="mb-2"><span class="pp-badge pp-badge-info">Open 24 hours</span></p>
+                <h3 class="mb-1">Riverside 24-Hour Animal Emergency</h3>
+                <p class="pp-muted mb-3">456 River Road, Anytown, USA</p>
+                <a href="tel:+15555550187" class="btn btn-primary">Call (555) 555-0187</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article class="card h-100">
+              <div class="card-body">
+                <p class="mb-2"><span class="pp-badge pp-badge-info">Your regular vet</span></p>
+                <h3 class="mb-1">Maple Row Veterinary Clinic</h3>
+                <p class="pp-muted mb-3">Mon&ndash;Fri 8:00 AM&ndash;6:00 PM, Sat 9:00 AM&ndash;1:00 PM</p>
+                <a href="tel:+15555550142" class="btn btn-outline-primary">Call (555) 555-0142</a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Poison control -->
+      <section class="pp-section" aria-labelledby="poison-heading">
+        <h2 id="poison-heading" class="mb-3">Poison control</h2>
+        <p class="pp-muted pp-prose mb-4">If your pet may have eaten something harmful, call right away. Both services are open 24 hours a day, every day, and a consultation fee may apply. Have your pet's weight, what they got into, how much, and when ready.</p>
+
+        <div class="row g-4 mb-4">
+
+          <div class="col-md-6">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="mb-3">ASPCA Poison Control</h3>
+                <a href="tel:+18884264435" class="btn btn-outline-primary">Call (888) 426-4435</a>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article class="card h-100">
+              <div class="card-body">
+                <h3 class="mb-3">Pet Poison Helpline</h3>
+                <a href="tel:+18557647661" class="btn btn-outline-primary">Call (855) 764-7661</a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <p class="pp-highlight mb-0">If your pet seems very unwell, don't wait. Go to the nearest emergency animal hospital.</p>
+      </section>
+
+      <!-- Helpful pet-care resources -->
+      <section class="pp-section" aria-labelledby="guides-heading">
+        <h2 id="guides-heading" class="mb-3">Helpful pet-care guides</h2>
+        <div class="card">
+          <ul class="list-group list-group-flush">
+            <li class="list-group-item p-4">
+              <a href="https://www.aspca.org/pet-care" class="fw-semibold">ASPCA pet care</a>
+              <p class="pp-muted small mb-0">General care guides for dogs, cats, and other pets.</p>
+            </li>
+            <li class="list-group-item p-4">
+              <a href="https://www.avma.org/resources-tools/pet-owners/responsible-pet-ownership" class="fw-semibold">AVMA: responsible pet ownership</a>
+              <p class="pp-muted small mb-0">Guidance for pet owners from the American Veterinary Medical Association.</p>
+            </li>
+            <li class="list-group-item p-4">
+              <a href="https://www.petpoisonhelpline.com/poisons/" class="fw-semibold">Pet Poison Helpline: poison list</a>
+              <p class="pp-muted small mb-0">Look up foods, plants, and products that can be harmful to pets.</p>
+            </li>
+            <li class="list-group-item p-4">
+              <a href="https://www.aspca.org/pet-care/animal-poison-control" class="fw-semibold">ASPCA Poison Control information</a>
+              <p class="pp-muted small mb-0">What to expect when you call, and tips for keeping pets safe.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <p class="pp-muted small mb-0">The emergency hospital and clinic details above are fictional examples. PawPal does not give veterinary advice. In an emergency, contact a veterinarian right away.</p>
+
     </main>
 
     <footer class="pp-footer py-4 mt-5">
       <div class="container">
-        <p class="mb-0">PawPal is a student design prototype. All pet and health information shown is fictional.</p>
+        <p class="mb-0">PawPal is a student design prototype. All health information shown is fictional.</p>
       </div>
     </footer>
 

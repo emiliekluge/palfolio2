@@ -34,7 +34,7 @@
     <header>
       <nav class="navbar navbar-expand-lg pp-navbar" aria-label="Main navigation">
         <div class="container">
-          <a class="navbar-brand" href="index.html">PawPal</a>
+          <a class="navbar-brand pp-wordmark" href="index.html">Paw<span class="pp-wordmark-pal">Pal</span><span class="pp-wordmark-dot" aria-hidden="true"></span></a>
 
           <!-- Emergency link sits outside the collapsing menu so it is always visible, even on phones -->
           <a class="nav-emergency px-3 py-2 text-decoration-none ms-auto ms-lg-0 me-2 me-lg-0 order-lg-last" href="resources.html#emergency">Emergency</a>
@@ -70,13 +70,109 @@
     </header>
 
     <main id="main" class="container py-5">
+
       <h1>Pets</h1>
-      <p class="pp-muted pp-prose">Page content goes here.</p>
+      <p class="pp-muted pp-prose pp-section">Everything about Milo and Landon in one place. Details here are fictional examples for this prototype.</p>
+
+      <!-- Milo -->
+      <section id="milo" class="pp-section" aria-labelledby="milo-heading">
+        <article class="card overflow-hidden">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="images/milo.jpg" class="pp-profile-photo" width="800" height="800"
+                   alt="Milo, a small white and brown Chihuahua mix, looking at the camera with his tongue out">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body p-4">
+                <h2 id="milo-heading" class="mb-1">Milo</h2>
+                <p class="pp-muted mb-4">Chihuahua / Jack Russell mix</p>
+
+                <dl class="row mb-4">
+                  <dt class="col-sm-4 fw-normal pp-muted">Age</dt>
+                  <dd class="col-sm-8 mb-2">About 8&ndash;9 years (estimated)</dd>
+                  <dt class="col-sm-4 fw-normal pp-muted">Weight</dt>
+                  <dd class="col-sm-8 mb-2">15 lb</dd>
+                  <dt class="col-sm-4 fw-normal pp-muted">Coloring</dt>
+                  <dd class="col-sm-8 mb-2">White with brown markings</dd>
+                  <dt class="col-sm-4 fw-normal pp-muted">Adopted</dt>
+                  <dd class="col-sm-8 mb-2">June 2019</dd>
+                  <dt class="col-sm-4 fw-normal pp-muted">Veterinarian</dt>
+                  <dd class="col-sm-8 mb-0">Maple Row Veterinary Clinic</dd>
+                </dl>
+
+                <h3 class="mb-2">About Milo</h3>
+                <p class="pp-prose">Milo is a calm senior companion who loves short walks and sunny spots on the couch.</p>
+
+                <h3 class="mb-2">Care notes</h3>
+                <ul class="mb-4">
+                  <li>Feeding: twice a day</li>
+                  <li>Exercise: short walks, morning and evening</li>
+                  <li>Daily joint supplement with dinner</li>
+                </ul>
+
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="health-records.html" class="btn btn-outline-primary btn-sm">Health records<span class="visually-hidden"> for Milo</span></a>
+                  <a href="medications.html" class="btn btn-outline-primary btn-sm">Medications<span class="visually-hidden"> for Milo</span></a>
+                  <a href="appointments.html" class="btn btn-outline-primary btn-sm">Appointments<span class="visually-hidden"> for Milo</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Landon -->
+      <section id="landon" class="pp-section" aria-labelledby="landon-heading">
+        <article class="card overflow-hidden">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="images/landon.jpg" class="pp-profile-photo" width="640" height="640"
+                   alt="Landon, a reddish-brown pit bull, standing on grass and smiling at the camera">
+            </div>
+            <div class="col-md-8">
+              <div class="card-body p-4">
+                <h2 id="landon-heading" class="mb-1">Landon</h2>
+                <p class="pp-muted mb-4">Pit Bull Terrier</p>
+
+                <dl class="row mb-4">
+                  <dt class="col-sm-4 fw-normal pp-muted">Age</dt>
+                  <dd class="col-sm-8 mb-2">About 2 years</dd>
+                  <dt class="col-sm-4 fw-normal pp-muted">Weight</dt>
+                  <dd class="col-sm-8 mb-2">52 lb</dd>
+                  <dt class="col-sm-4 fw-normal pp-muted">Coloring</dt>
+                  <dd class="col-sm-8 mb-2">Reddish brown with a white chest</dd>
+                  <dt class="col-sm-4 fw-normal pp-muted">Adopted</dt>
+                  <dd class="col-sm-8 mb-2">September 2026</dd>
+                  <dt class="col-sm-4 fw-normal pp-muted">Veterinarian</dt>
+                  <dd class="col-sm-8 mb-0">Maple Row Veterinary Clinic</dd>
+                </dl>
+
+                <h3 class="mb-2">About Landon</h3>
+                <p class="pp-prose">Landon is a friendly, energetic young dog who loves long walks and play sessions.</p>
+
+                <h3 class="mb-2">Care notes</h3>
+                <ul class="mb-4">
+                  <li>Feeding: twice a day</li>
+                  <li>Exercise: a long walk or play session every day</li>
+                  <li>Monthly flea and tick prevention</li>
+                </ul>
+
+                <div class="d-flex flex-wrap gap-2">
+                  <a href="health-records.html" class="btn btn-outline-primary btn-sm">Health records<span class="visually-hidden"> for Landon</span></a>
+                  <a href="medications.html" class="btn btn-outline-primary btn-sm">Medications<span class="visually-hidden"> for Landon</span></a>
+                  <a href="appointments.html" class="btn btn-outline-primary btn-sm">Appointments<span class="visually-hidden"> for Landon</span></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
     </main>
 
     <footer class="pp-footer py-4 mt-5">
       <div class="container">
-        <p class="mb-0">PawPal is a student design prototype. All pet and health information shown is fictional.</p>
+        <p class="mb-0">PawPal is a student design prototype. All health information shown is fictional.</p>
       </div>
     </footer>
 

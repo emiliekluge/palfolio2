@@ -34,7 +34,7 @@
     <header>
       <nav class="navbar navbar-expand-lg pp-navbar" aria-label="Main navigation">
         <div class="container">
-          <a class="navbar-brand" href="index.html">PawPal</a>
+          <a class="navbar-brand pp-wordmark" href="index.html">Paw<span class="pp-wordmark-pal">Pal</span><span class="pp-wordmark-dot" aria-hidden="true"></span></a>
 
           <!-- Emergency link sits outside the collapsing menu so it is always visible, even on phones -->
           <a class="nav-emergency px-3 py-2 text-decoration-none ms-auto ms-lg-0 me-2 me-lg-0 order-lg-last" href="resources.html#emergency">Emergency</a>
@@ -68,15 +68,166 @@
         </div>
       </nav>
     </header>
+      <main id="main" class="container py-5">
 
-    <main id="main" class="container py-5">
-      <h1>Dashboard</h1>
-      <p class="pp-muted pp-prose">Page content goes here.</p>
+      <!-- Welcome: greeting + one-line status summary (fictional data) -->
+      <section class="pp-section" aria-labelledby="welcome-heading">
+        <h1 id="welcome-heading">Welcome back!</h1>
+        <p class="pp-muted pp-prose mb-0">Milo and Landon are up to date on vaccines. You have 2 medications due today and 1 appointment coming up on December 18.</p>
+      </section>
+
+      <div class="row g-4">
+
+        <!-- Today: medications and care tasks -->
+        <div class="col-lg-7">
+          <section class="card h-100" aria-labelledby="today-heading">
+            <div class="card-body">
+              <h2 id="today-heading" class="mb-4">Today</h2>
+
+              <h3 class="mb-2">Medications</h3>
+              <ul class="list-group list-group-flush mb-2">
+                <li class="list-group-item px-0 d-flex justify-content-between align-items-center gap-3">
+                  <div>
+                    <p class="fw-semibold mb-0">Milo: heartworm prevention</p>
+                    <p class="pp-muted small mb-0">1 chewable, monthly</p>
+                  </div>
+                  <span class="pp-badge pp-badge-warn">Due today</span>
+                </li>
+                <li class="list-group-item px-0 d-flex justify-content-between align-items-center gap-3">
+                  <div>
+                    <p class="fw-semibold mb-0">Milo: joint supplement</p>
+                    <p class="pp-muted small mb-0">1 chew, with dinner</p>
+                  </div>
+                  <span class="pp-badge pp-badge-warn">Due today</span>
+                </li>
+              </ul>
+              <p class="mb-4"><a href="medications.html">See all medications</a></p>
+
+              <h3 class="mb-2">Care tasks</h3>
+              <ul class="list-group list-group-flush">
+                <li class="list-group-item px-0">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="task-milo-walk">
+                    <label class="form-check-label" for="task-milo-walk">Milo: short evening walk</label>
+                  </div>
+                </li>
+                <li class="list-group-item px-0">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="task-landon-walk">
+                    <label class="form-check-label" for="task-landon-walk">Landon: long walk or play session</label>
+                  </div>
+                </li>
+                <li class="list-group-item px-0">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="task-water">
+                    <label class="form-check-label" for="task-water">Refill water bowls</label>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </section>
+        </div>
+
+        <!-- Chunk 2 goes here: upcoming appointments card -->
+        <!-- Upcoming appointments (fictional clinic and dates) -->
+        <div class="col-lg-5">
+          <section class="card h-100" aria-labelledby="appointments-heading">
+            <div class="card-body">
+              <h2 id="appointments-heading" class="mb-4">Upcoming appointments</h2>
+
+              <ul class="list-group list-group-flush mb-2">
+                <li class="list-group-item px-0">
+                  <p class="fw-semibold mb-0">Milo: senior wellness checkup</p>
+                  <p class="mb-0"><time datetime="2026-12-18T10:30">Friday, December 18 at 10:30 AM</time></p>
+                  <p class="pp-muted small mb-0">Maple Row Veterinary Clinic</p>
+                </li>
+                <li class="list-group-item px-0">
+                  <p class="fw-semibold mb-0">Landon: vaccine booster</p>
+                  <p class="mb-0"><time datetime="2027-01-06T14:15">Wednesday, January 6 at 2:15 PM</time></p>
+                  <p class="pp-muted small mb-0">Maple Row Veterinary Clinic</p>
+                </li>
+              </ul>
+
+              <p class="pp-highlight small mb-4">Bring Milo's vaccine records to his checkup.</p>
+
+              <p class="mb-0"><a href="appointments.html">See all appointments</a></p>
+            </div>
+          </section>
+        </div>
+
+      <!-- Chunk 3 goes here: pet summary cards for Milo and Landon -->
+      <!-- Your pets: one summary card per pet -->
+      <section class="mt-5" aria-labelledby="pets-heading">
+        <h2 id="pets-heading" class="mb-4">Your pets</h2>
+
+        <div class="row g-4">
+
+          <!-- Milo -->
+          <div class="col-lg-6">
+            <article class="card h-100 overflow-hidden">
+              <div class="row g-0 h-100">
+                <div class="col-4">
+                  <div class="ratio ratio-1x1">
+                    <img src="images/milo.jpg" class="object-fit-cover" width="800" height="800" loading="lazy"
+                         alt="Milo, a small white and brown Chihuahua mix, looking at the camera with his tongue out">
+                  </div>
+                </div>
+                <div class="col-8">
+                  <div class="card-body">
+                    <h3 class="mb-2">Milo</h3>
+                    <p class="mb-3"><span class="pp-badge pp-badge-ok">Vaccines up to date</span></p>
+                    <dl class="row mb-3 small">
+                      <dt class="col-5 fw-normal pp-muted">Breed</dt>
+                      <dd class="col-7 mb-1">Chihuahua / Jack Russell mix</dd>
+                      <dt class="col-5 fw-normal pp-muted">Age</dt>
+                      <dd class="col-7 mb-1">About 8&ndash;9 years</dd>
+                      <dt class="col-5 fw-normal pp-muted">Weight</dt>
+                      <dd class="col-7 mb-0">15 lb</dd>
+                    </dl>
+                    <a href="pets.html#milo" class="btn btn-outline-primary btn-sm">View profile<span class="visually-hidden"> for Milo</span></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Landon -->
+          <div class="col-lg-6">
+            <article class="card h-100 overflow-hidden">
+              <div class="row g-0 h-100">
+                <div class="col-4">
+                  <div class="ratio ratio-1x1">
+                    <img src="images/landon.jpg" class="object-fit-cover" width="640" height="640" loading="lazy"
+                         alt="Landon, a reddish-brown pit bull, standing on grass and smiling at the camera">
+                  </div>
+                </div>
+                <div class="col-8">
+                  <div class="card-body">
+                    <h3 class="mb-2">Landon</h3>
+                    <p class="mb-3"><span class="pp-badge pp-badge-ok">Vaccines up to date</span></p>
+                    <dl class="row mb-3 small">
+                      <dt class="col-5 fw-normal pp-muted">Breed</dt>
+                      <dd class="col-7 mb-1">Pit Bull Terrier</dd>
+                      <dt class="col-5 fw-normal pp-muted">Age</dt>
+                      <dd class="col-7 mb-1">About 2 years</dd>
+                      <dt class="col-5 fw-normal pp-muted">Weight</dt>
+                      <dd class="col-7 mb-0">52 lb</dd>
+                    </dl>
+                    <a href="pets.html#landon" class="btn btn-outline-primary btn-sm">View profile<span class="visually-hidden"> for Landon</span></a>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
     </main>
 
     <footer class="pp-footer py-4 mt-5">
       <div class="container">
-        <p class="mb-0">PawPal is a student design prototype. All pet and health information shown is fictional.</p>
+        <p class="mb-0">PawPal is a student design prototype. All health information shown is fictional.</p>
       </div>
     </footer>
 

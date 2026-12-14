@@ -223,3 +223,48 @@ h3, .h3 { font-size: 1.15rem; }
     scroll-behavior: auto !important;
   }
 }
+
+.form-check-input:checked {
+  background-color: var(--pp-primary-strong);
+  border-color: var(--pp-primary-strong);
+}
+
+.pp-profile-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+@media (min-width: 768px) {
+  .pp-profile-photo { height: 100%; aspect-ratio: auto; }
+}
+
+.table {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--pp-ink);
+  --bs-table-border-color: var(--pp-border);
+}
+
+
+/* Wordmark */
+.pp-navbar .pp-wordmark {
+  font-family: var(--pp-font-heading);
+  font-weight: 600;
+  font-size: 1.5rem;
+  letter-spacing: -0.02em;   /* tracking: more negative = tighter */
+  color: var(--pp-ink);      /* "Paw" */
+}
+.pp-navbar .pp-wordmark .pp-wordmark-pal {
+  color: var(--pp-primary-strong);   /* "Pal" (the two-tone) */
+}
+.pp-wordmark-dot {           /* the small yellow accent, like a period */
+  display: inline-block;
+  width: 0.3em;
+  height: 0.3em;
+  margin-left: 0.08em;
+  border-radius: 50%;
+  background: var(--pp-accent);
+}
+
+
+

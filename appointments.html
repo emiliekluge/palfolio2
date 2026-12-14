@@ -34,7 +34,7 @@
     <header>
       <nav class="navbar navbar-expand-lg pp-navbar" aria-label="Main navigation">
         <div class="container">
-          <a class="navbar-brand" href="index.html">PawPal</a>
+          <a class="navbar-brand pp-wordmark" href="index.html">Paw<span class="pp-wordmark-pal">Pal</span><span class="pp-wordmark-dot" aria-hidden="true"></span></a>
 
           <!-- Emergency link sits outside the collapsing menu so it is always visible, even on phones -->
           <a class="nav-emergency px-3 py-2 text-decoration-none ms-auto ms-lg-0 me-2 me-lg-0 order-lg-last" href="resources.html#emergency">Emergency</a>
@@ -70,13 +70,109 @@
     </header>
 
     <main id="main" class="container py-5">
+
       <h1>Appointments</h1>
-      <p class="pp-muted pp-prose">Page content goes here.</p>
+      <p class="pp-muted pp-prose pp-section">2 upcoming appointments. Next: Milo's checkup on Friday, December 18.</p>
+
+      <!-- Upcoming appointments -->
+      <section class="pp-section" aria-labelledby="upcoming-heading">
+        <h2 id="upcoming-heading" class="mb-3">Upcoming</h2>
+        <div class="row g-4">
+
+          <div class="col-md-6">
+            <article class="card h-100">
+              <div class="card-body">
+                <p class="mb-2"><span class="pp-badge pp-badge-info">Milo</span></p>
+                <h3 class="mb-2">Senior wellness checkup</h3>
+                <p class="mb-1"><time datetime="2026-12-18T10:30">Friday, December 18 at 10:30 AM</time></p>
+                <p class="pp-muted small mb-3">Maple Row Veterinary Clinic</p>
+                <p class="pp-highlight small mb-0">Bring Milo's vaccine records to his checkup.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6">
+            <article class="card h-100">
+              <div class="card-body">
+                <p class="mb-2"><span class="pp-badge pp-badge-info">Landon</span></p>
+                <h3 class="mb-2">Vaccine booster</h3>
+                <p class="mb-1"><time datetime="2027-01-06T14:15">Wednesday, January 6 at 2:15 PM</time></p>
+                <p class="pp-muted small mb-0">Maple Row Veterinary Clinic</p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Veterinary information (fictional clinic) -->
+      <section class="pp-section" aria-labelledby="vet-heading">
+        <h2 id="vet-heading" class="mb-3">Veterinary information</h2>
+        <div class="card">
+          <div class="card-body">
+            <dl class="row mb-0">
+              <dt class="col-sm-3 fw-normal pp-muted">Clinic</dt>
+              <dd class="col-sm-9 mb-2">Maple Row Veterinary Clinic</dd>
+              <dt class="col-sm-3 fw-normal pp-muted">Veterinarian</dt>
+              <dd class="col-sm-9 mb-2">Dr. Alex Rivera</dd>
+              <dt class="col-sm-3 fw-normal pp-muted">Phone</dt>
+              <dd class="col-sm-9 mb-2"><a href="tel:+15555550142">(555) 555-0142</a></dd>
+              <dt class="col-sm-3 fw-normal pp-muted">Address</dt>
+              <dd class="col-sm-9 mb-2">123 Maple Row Lane, Anytown, USA</dd>
+              <dt class="col-sm-3 fw-normal pp-muted">Hours</dt>
+              <dd class="col-sm-9 mb-2">
+                Monday to Friday, 8:00 AM to 6:00 PM<br>
+                Saturday, 9:00 AM to 1:00 PM<br>
+                Closed Sunday
+              </dd>
+              <dt class="col-sm-3 fw-normal pp-muted">After hours</dt>
+              <dd class="col-sm-9 mb-0">In an emergency, see <a href="resources.html#emergency">emergency contacts</a>.</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Previous appointments -->
+      <section class="pp-section" aria-labelledby="previous-heading">
+        <h2 id="previous-heading" class="mb-3">Previous</h2>
+        <div class="card overflow-hidden">
+          <div class="table-responsive">
+            <table class="table align-middle mb-0">
+              <caption class="visually-hidden">Previous appointments, most recent first</caption>
+              <thead>
+                <tr>
+                  <th scope="col" class="ps-4">Date</th>
+                  <th scope="col">Pet</th>
+                  <th scope="col">Visit</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="ps-4"><time datetime="2026-09-24">Sep 24, 2026</time></td>
+                  <td>Landon</td>
+                  <td>New-pet wellness exam</td>
+                </tr>
+                <tr>
+                  <td class="ps-4"><time datetime="2026-08-12">Aug 12, 2026</time></td>
+                  <td>Milo</td>
+                  <td>Dental cleaning</td>
+                </tr>
+                <tr>
+                  <td class="ps-4"><time datetime="2025-12-11">Dec 11, 2025</time></td>
+                  <td>Milo</td>
+                  <td>Annual exam and vaccines</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
     </main>
 
     <footer class="pp-footer py-4 mt-5">
       <div class="container">
-        <p class="mb-0">PawPal is a student design prototype. All pet and health information shown is fictional.</p>
+        <p class="mb-0">PawPal is a student design prototype. All health information shown is fictional.</p>
       </div>
     </footer>
 
