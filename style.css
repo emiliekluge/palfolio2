@@ -1,6 +1,6 @@
 /* ADD YOUR CUSTOM CSS TO THIS FILE BELOW */
 /* ==========================================================================
-   PawPal - custom styles (loads AFTER Bootstrap, so these rules win ties)
+   PalFolio - custom styles (loads AFTER Bootstrap, so these rules win ties)
    Sections: 1 Tokens | 2 Bootstrap overrides | 3 Base | 4 Components | 5 Motion
    ========================================================================== */
 
@@ -61,6 +61,8 @@
   --bs-border-color: var(--pp-border);
   --bs-link-color: var(--pp-primary-strong);
   --bs-link-hover-color: var(--pp-primary-deep);
+  --bs-link-color-rgb: 61, 106, 153;        /* #3D6A99 */
+  --bs-link-hover-color-rgb: 47, 85, 128;   /* #2F5580 */
 }
 
 /* Buttons set their colors on the class itself, so override at that level */
@@ -252,10 +254,10 @@ h3, .h3 { font-size: 1.15rem; }
   font-weight: 600;
   font-size: 1.5rem;
   letter-spacing: -0.02em;   /* tracking: more negative = tighter */
-  color: var(--pp-ink);      /* "Paw" */
+  color: var(--pp-ink);      /* "Pal" */
 }
 .pp-navbar .pp-wordmark .pp-wordmark-pal {
-  color: var(--pp-primary-strong);   /* "Pal" (the two-tone) */
+  color: var(--pp-primary-strong);   /* "Folio" (the two-tone) */
 }
 .pp-wordmark-dot {           /* the small yellow accent, like a period */
   display: inline-block;
@@ -266,5 +268,59 @@ h3, .h3 { font-size: 1.15rem; }
   background: var(--pp-accent);
 }
 
+/* Health timeline */
+.pp-timeline {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-left: 2px solid var(--pp-border);
+}
+.pp-timeline li {
+  position: relative;
+  padding: 0 0 1.5rem 1.5rem;
+}
+.pp-timeline li::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 0.35rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--pp-primary);
+  border: 2px solid var(--pp-surface);
+}
+.pp-timeline li.is-upcoming::before {
+  background: var(--pp-surface);
+  border-color: var(--pp-primary);
+}
 
+/* Pet color coding: soft name highlights. The name text is always there; color is a helper. */
+:root {
+  --pp-milo: #4F3F8F;    --pp-milo-tint: #E4DCF7;   /* soft violet */
+  --pp-landon: #1F6B63;  --pp-landon-tint: #D3EEE8; /* soft teal */
+}
+.pp-pet-milo   { --pp-pet: var(--pp-milo);   --pp-pet-tint: var(--pp-milo-tint); }
+.pp-pet-landon { --pp-pet: var(--pp-landon); --pp-pet-tint: var(--pp-landon-tint); }
 
+.pp-name,
+.pp-pet-chip {
+  display: inline-block;
+  padding: 0.05em 0.55em;
+  border-radius: 0.4em;
+  background: var(--pp-pet-tint);
+  color: var(--pp-pet);
+}
+.pp-pet-chip {          /* the name chips on the Appointments cards */
+  padding: 0.25rem 0.65rem;
+  border-radius: var(--pp-radius-sm);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+/* Lists inside cards: no grey band (Bootstrap defaults list items to the page background) */
+.list-group {
+  --bs-list-group-bg: transparent;
+  --bs-list-group-color: var(--pp-ink);
+  --bs-list-group-border-color: var(--pp-border);
+}

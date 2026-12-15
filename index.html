@@ -3,21 +3,24 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="PawPal is a calm, organized dashboard for managing your pets' appointments, medications, and health records in one place.">
+    <meta name="description" content="PalFolio is a calm, organized dashboard for managing your pets' appointments, medications, and health records in one place.">
     <meta name="author" content="Emilie Kluge">
-    <title>PawPal · Dashboard</title>
+    <title>PalFolio · Dashboard</title>
 
     <!--
     AI Use Disclosure:
     Tool(s): Claude (chat)
-    Purpose: [FILL IN: what you actually used it for]
-    Human Role: [FILL IN: what you chose, modified, or rejected, and how you verified it]
+    Purpose: Purpose: Helped write the HTML and CSS code for the site, page by page. Also explained Bootstrap components, suggested color-contrast fixes, helped crop and compress my dog photos, and checked my pages for validation and accessibility problems.
+    Human Role: I came up with the PalFolio concept and knew what I wanted the site to look like: the calm blue palette, the fonts, and the modern dashboard style. I made the design decisions and chose which suggestions to use. I rejected the starter logo the AI drafted, designed my own logo options, and chose a text wordmark. I removed icons that looked too cramped, changed how the pets are color coded, edited the layout and wording, and supplied all of the photos and sample content. I verified responsiveness manually and checked every page in the W3C validator.
     -->
 
    <!-- Bootstrap v5.3.8 -->
    <!-- LOAD BOOTSTRAP CSS - DO NOT DELETE -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
    <!-- END LOADING BOOTSTRAP CSS -->
+
+   <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <!-- Fonts: Poppins (headings), Inter (body) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,6 +29,7 @@
 
    <!-- Custom styles - add your own CSS to this stylesheet -->
     <link href="style.css" rel="stylesheet">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   </head>
   <body>
 
@@ -34,7 +38,7 @@
     <header>
       <nav class="navbar navbar-expand-lg pp-navbar" aria-label="Main navigation">
         <div class="container">
-          <a class="navbar-brand pp-wordmark" href="index.html">Paw<span class="pp-wordmark-pal">Pal</span><span class="pp-wordmark-dot" aria-hidden="true"></span></a>
+          <a class="navbar-brand pp-wordmark" href="index.html">Pal<span class="pp-wordmark-pal">Folio</span><span class="pp-wordmark-dot" aria-hidden="true"></span></a>
 
           <!-- Emergency link sits outside the collapsing menu so it is always visible, even on phones -->
           <a class="nav-emergency px-3 py-2 text-decoration-none ms-auto ms-lg-0 me-2 me-lg-0 order-lg-last" href="resources.html#emergency">Emergency</a>
@@ -68,7 +72,8 @@
         </div>
       </nav>
     </header>
-      <main id="main" class="container py-5">
+
+    <main id="main" class="container py-5">
 
       <!-- Welcome: greeting + one-line status summary (fictional data) -->
       <section class="pp-section" aria-labelledby="welcome-heading">
@@ -88,17 +93,17 @@
               <ul class="list-group list-group-flush mb-2">
                 <li class="list-group-item px-0 d-flex justify-content-between align-items-center gap-3">
                   <div>
-                    <p class="fw-semibold mb-0">Milo: heartworm prevention</p>
+                    <p class="fw-semibold mb-0"><span class="pp-name pp-pet-milo">Milo</span>&#32;Heartworm prevention</p>
                     <p class="pp-muted small mb-0">1 chewable, monthly</p>
                   </div>
-                  <span class="pp-badge pp-badge-warn">Due today</span>
+                  <span class="pp-badge pp-badge-warn"><i class="bi bi-clock" aria-hidden="true"></i> Due today</span>
                 </li>
                 <li class="list-group-item px-0 d-flex justify-content-between align-items-center gap-3">
                   <div>
-                    <p class="fw-semibold mb-0">Milo: joint supplement</p>
+                    <p class="fw-semibold mb-0"><span class="pp-name pp-pet-milo">Milo</span>&#32;Joint supplement</p>
                     <p class="pp-muted small mb-0">1 chew, with dinner</p>
                   </div>
-                  <span class="pp-badge pp-badge-warn">Due today</span>
+                  <span class="pp-badge pp-badge-warn"><i class="bi bi-clock" aria-hidden="true"></i> Due today</span>
                 </li>
               </ul>
               <p class="mb-4"><a href="medications.html">See all medications</a></p>
@@ -108,13 +113,13 @@
                 <li class="list-group-item px-0">
                   <div class="form-check">
                     <input class="form-check-input" type="checkbox" id="task-milo-walk">
-                    <label class="form-check-label" for="task-milo-walk">Milo: short evening walk</label>
+                    <label class="form-check-label" for="task-milo-walk"><span class="pp-name pp-pet-milo">Milo</span>&#32;Short evening walk</label>
                   </div>
                 </li>
                 <li class="list-group-item px-0">
                   <div class="form-check">
                     <input class="form-check-input" type="checkbox" id="task-landon-walk">
-                    <label class="form-check-label" for="task-landon-walk">Landon: long walk or play session</label>
+                    <label class="form-check-label" for="task-landon-walk"><span class="pp-name pp-pet-landon">Landon</span>&#32;Long walk or play session</label>
                   </div>
                 </li>
                 <li class="list-group-item px-0">
@@ -128,7 +133,6 @@
           </section>
         </div>
 
-        <!-- Chunk 2 goes here: upcoming appointments card -->
         <!-- Upcoming appointments (fictional clinic and dates) -->
         <div class="col-lg-5">
           <section class="card h-100" aria-labelledby="appointments-heading">
@@ -137,12 +141,12 @@
 
               <ul class="list-group list-group-flush mb-2">
                 <li class="list-group-item px-0">
-                  <p class="fw-semibold mb-0">Milo: senior wellness checkup</p>
+                  <p class="fw-semibold mb-0"><span class="pp-name pp-pet-milo">Milo</span>&#32;Senior wellness checkup</p>
                   <p class="mb-0"><time datetime="2026-12-18T10:30">Friday, December 18 at 10:30 AM</time></p>
                   <p class="pp-muted small mb-0">Maple Row Veterinary Clinic</p>
                 </li>
                 <li class="list-group-item px-0">
-                  <p class="fw-semibold mb-0">Landon: vaccine booster</p>
+                  <p class="fw-semibold mb-0"><span class="pp-name pp-pet-landon">Landon</span>&#32;Vaccine booster</p>
                   <p class="mb-0"><time datetime="2027-01-06T14:15">Wednesday, January 6 at 2:15 PM</time></p>
                   <p class="pp-muted small mb-0">Maple Row Veterinary Clinic</p>
                 </li>
@@ -155,7 +159,8 @@
           </section>
         </div>
 
-      <!-- Chunk 3 goes here: pet summary cards for Milo and Landon -->
+      </div>
+
       <!-- Your pets: one summary card per pet -->
       <section class="mt-5" aria-labelledby="pets-heading">
         <h2 id="pets-heading" class="mb-4">Your pets</h2>
@@ -174,8 +179,8 @@
                 </div>
                 <div class="col-8">
                   <div class="card-body">
-                    <h3 class="mb-2">Milo</h3>
-                    <p class="mb-3"><span class="pp-badge pp-badge-ok">Vaccines up to date</span></p>
+                    <h3 class="mb-2"><span class="pp-name pp-pet-milo">Milo</span></h3>
+                    <p class="mb-3"><span class="pp-badge pp-badge-ok"><i class="bi bi-check-circle" aria-hidden="true"></i> Vaccines up to date</span></p>
                     <dl class="row mb-3 small">
                       <dt class="col-5 fw-normal pp-muted">Breed</dt>
                       <dd class="col-7 mb-1">Chihuahua / Jack Russell mix</dd>
@@ -203,8 +208,8 @@
                 </div>
                 <div class="col-8">
                   <div class="card-body">
-                    <h3 class="mb-2">Landon</h3>
-                    <p class="mb-3"><span class="pp-badge pp-badge-ok">Vaccines up to date</span></p>
+                    <h3 class="mb-2"><span class="pp-name pp-pet-landon">Landon</span></h3>
+                    <p class="mb-3"><span class="pp-badge pp-badge-ok"><i class="bi bi-check-circle" aria-hidden="true"></i> Vaccines up to date</span></p>
                     <dl class="row mb-3 small">
                       <dt class="col-5 fw-normal pp-muted">Breed</dt>
                       <dd class="col-7 mb-1">Pit Bull Terrier</dd>
@@ -227,7 +232,7 @@
 
     <footer class="pp-footer py-4 mt-5">
       <div class="container">
-        <p class="mb-0">PawPal is a student design prototype. All health information shown is fictional.</p>
+        <p class="mb-0">PalFolio is a student design prototype. All health information shown is fictional.</p>
       </div>
     </footer>
 

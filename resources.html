@@ -3,21 +3,17 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="PawPal is a calm, organized dashboard for managing your pets' appointments, medications, and health records in one place.">
+    <meta name="description" content="PalFolio is a calm, organized dashboard for managing your pets' appointments, medications, and health records in one place.">
     <meta name="author" content="Emilie Kluge">
-    <title>PawPal · Resources</title>
-
-    <!--
-    AI Use Disclosure:
-    Tool(s): Claude (chat)
-    Purpose: [FILL IN: what you actually used it for]
-    Human Role: [FILL IN: what you chose, modified, or rejected, and how you verified it]
-    -->
+    <title>PalFolio · Resources</title>
 
    <!-- Bootstrap v5.3.8 -->
    <!-- LOAD BOOTSTRAP CSS - DO NOT DELETE -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
    <!-- END LOADING BOOTSTRAP CSS -->
+
+   <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 
     <!-- Fonts: Poppins (headings), Inter (body) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -26,6 +22,7 @@
 
    <!-- Custom styles - add your own CSS to this stylesheet -->
     <link href="style.css" rel="stylesheet">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   </head>
   <body>
 
@@ -34,7 +31,7 @@
     <header>
       <nav class="navbar navbar-expand-lg pp-navbar" aria-label="Main navigation">
         <div class="container">
-          <a class="navbar-brand pp-wordmark" href="index.html">Paw<span class="pp-wordmark-pal">Pal</span><span class="pp-wordmark-dot" aria-hidden="true"></span></a>
+          <a class="navbar-brand pp-wordmark" href="index.html">Pal<span class="pp-wordmark-pal">Folio</span><span class="pp-wordmark-dot" aria-hidden="true"></span></a>
 
           <!-- Emergency link sits outside the collapsing menu so it is always visible, even on phones -->
           <a class="nav-emergency px-3 py-2 text-decoration-none ms-auto ms-lg-0 me-2 me-lg-0 order-lg-last" href="resources.html#emergency">Emergency</a>
@@ -85,7 +82,7 @@
                 <p class="mb-2"><span class="pp-badge pp-badge-info">Open 24 hours</span></p>
                 <h3 class="mb-1">Riverside 24-Hour Animal Emergency</h3>
                 <p class="pp-muted mb-3">456 River Road, Anytown, USA</p>
-                <a href="tel:+15555550187" class="btn btn-primary">Call (555) 555-0187</a>
+                <a href="tel:+15555550187" class="btn btn-primary"><i class="bi bi-telephone" aria-hidden="true"></i> Call (555) 555-0187</a>
               </div>
             </article>
           </div>
@@ -96,7 +93,7 @@
                 <p class="mb-2"><span class="pp-badge pp-badge-info">Your regular vet</span></p>
                 <h3 class="mb-1">Maple Row Veterinary Clinic</h3>
                 <p class="pp-muted mb-3">Mon&ndash;Fri 8:00 AM&ndash;6:00 PM, Sat 9:00 AM&ndash;1:00 PM</p>
-                <a href="tel:+15555550142" class="btn btn-outline-primary">Call (555) 555-0142</a>
+                <a href="tel:+15555550142" class="btn btn-outline-primary"><i class="bi bi-telephone" aria-hidden="true"></i> Call (555) 555-0142</a>
               </div>
             </article>
           </div>
@@ -115,7 +112,7 @@
             <article class="card h-100">
               <div class="card-body">
                 <h3 class="mb-3">ASPCA Poison Control</h3>
-                <a href="tel:+18884264435" class="btn btn-outline-primary">Call (888) 426-4435</a>
+                <a href="tel:+18884264435" class="btn btn-outline-primary"><i class="bi bi-telephone" aria-hidden="true"></i> Call (888) 426-4435</a>
               </div>
             </article>
           </div>
@@ -124,7 +121,7 @@
             <article class="card h-100">
               <div class="card-body">
                 <h3 class="mb-3">Pet Poison Helpline</h3>
-                <a href="tel:+18557647661" class="btn btn-outline-primary">Call (855) 764-7661</a>
+                <a href="tel:+18557647661" class="btn btn-outline-primary"><i class="bi bi-telephone" aria-hidden="true"></i> Call (855) 764-7661</a>
               </div>
             </article>
           </div>
@@ -140,32 +137,32 @@
         <div class="card">
           <ul class="list-group list-group-flush">
             <li class="list-group-item p-4">
-              <a href="https://www.aspca.org/pet-care" class="fw-semibold">ASPCA pet care</a>
+              <a href="https://www.aspca.org/pet-care" class="fw-semibold">ASPCA pet care <i class="bi bi-box-arrow-up-right small" aria-hidden="true"></i><span class="visually-hidden"> (external site)</span></a>
               <p class="pp-muted small mb-0">General care guides for dogs, cats, and other pets.</p>
             </li>
             <li class="list-group-item p-4">
-              <a href="https://www.avma.org/resources-tools/pet-owners/responsible-pet-ownership" class="fw-semibold">AVMA: responsible pet ownership</a>
+              <a href="https://www.avma.org/resources-tools/pet-owners/responsible-pet-ownership" class="fw-semibold">AVMA: responsible pet ownership <i class="bi bi-box-arrow-up-right small" aria-hidden="true"></i><span class="visually-hidden"> (external site)</span></a>
               <p class="pp-muted small mb-0">Guidance for pet owners from the American Veterinary Medical Association.</p>
             </li>
             <li class="list-group-item p-4">
-              <a href="https://www.petpoisonhelpline.com/poisons/" class="fw-semibold">Pet Poison Helpline: poison list</a>
+              <a href="https://www.petpoisonhelpline.com/poisons/" class="fw-semibold">Pet Poison Helpline: poison list <i class="bi bi-box-arrow-up-right small" aria-hidden="true"></i><span class="visually-hidden"> (external site)</span></a>
               <p class="pp-muted small mb-0">Look up foods, plants, and products that can be harmful to pets.</p>
             </li>
             <li class="list-group-item p-4">
-              <a href="https://www.aspca.org/pet-care/animal-poison-control" class="fw-semibold">ASPCA Poison Control information</a>
+              <a href="https://www.aspca.org/pet-care/animal-poison-control" class="fw-semibold">ASPCA Poison Control information <i class="bi bi-box-arrow-up-right small" aria-hidden="true"></i><span class="visually-hidden"> (external site)</span></a>
               <p class="pp-muted small mb-0">What to expect when you call, and tips for keeping pets safe.</p>
             </li>
           </ul>
         </div>
       </section>
 
-      <p class="pp-muted small mb-0">The emergency hospital and clinic details above are fictional examples. PawPal does not give veterinary advice. In an emergency, contact a veterinarian right away.</p>
+      <p class="pp-muted small mb-0">The emergency hospital and clinic details above are fictional examples. PalFolio does not give veterinary advice. In an emergency, contact a veterinarian right away.</p>
 
     </main>
 
     <footer class="pp-footer py-4 mt-5">
       <div class="container">
-        <p class="mb-0">PawPal is a student design prototype. All health information shown is fictional.</p>
+        <p class="mb-0">PalFolio is a student design prototype. All health information shown is fictional.</p>
       </div>
     </footer>
 
